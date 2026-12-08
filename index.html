@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="description"
@@ -12,9 +12,12 @@
   <meta property="og:url" content="https://vigor-gen.github.io/">
   <meta property="og:title" content="VIGOR: Zero-Shot Visual Generalization via Latent-Space Consistency in Model-Based Reinforcement Learning">
   <meta property="og:description" content="NeurIPS 2026 project page for VIGOR.">
-  <meta property="og:image" content="https://vigor-gen.github.io/static/images/vigor_icon.png">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:image" content="https://vigor-gen.github.io/static/images/vigor_icon.png">
+  <meta property="og:image" content="https://vigor-gen.github.io/static/images/og_image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VIGOR logo and paper title, NeurIPS 2026">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://vigor-gen.github.io/static/images/og_image.jpg">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-E0B73WP9GX"></script>
@@ -31,7 +34,6 @@
 
   <link rel="stylesheet" href="./static/css/bulma.min.css">
   <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
   <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
   <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
@@ -43,7 +45,6 @@
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
   <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
           onload="renderMathInElement(document.body);"></script>
@@ -399,7 +400,7 @@
             of its MBRL backbone. VIGOR enforces latent-space consistency through three interdependent components:
             (i) <i>asymmetric weak-to-strong augmentation</i>, which pairs weak-only and weak-to-strong latent views within a single batch;
             (ii) <i>dynamics-level consistency</i>, which enforces augmentation-invariant transition predictions through direct latent regression;
-            and (iii)<i>encoder-level stabilization</i>, which prevents encoder drift under the cross-augmentation supervision
+            and (iii) <i>encoder-level stabilization</i>, which prevents encoder drift under the cross-augmentation supervision
             imposed by dynamics-level consistency.
           </p>
           <p>
@@ -656,7 +657,7 @@
           </p>
         </div>
         <figure class="figure-block">
-          <img src="./static/images/vigor/Sample Efficiency.jpg" loading="lazy"
+          <img src="./static/images/vigor/sample_efficiency.jpg" loading="lazy"
                alt="Learning curves on DMC and Robosuite."/>
           <figcaption>
             IQM normalized scores on DMC and Robosuite. Shaded regions: 95% stratified bootstrap
@@ -669,35 +670,35 @@
         <h4 class="title is-5">walker-walk, light-color (hard)</h4>
         <div class="columns is-mobile is-multiline is-variable is-2">
           <div class="column is-one-fifth-tablet is-6-mobile">
-            <video autoplay muted loop playsinline width="100%">
+            <video data-lazy muted loop playsinline preload="none" width="100%">
               <source src="./static/videos/sidebyside/TD-MPC2_walker-walk_light_color_hard.mp4"
                       type="video/mp4">
             </video>
             <p class="video-label is-failure">TD-MPC2</p>
           </div>
           <div class="column is-one-fifth-tablet is-6-mobile">
-            <video autoplay muted loop playsinline width="100%">
+            <video data-lazy muted loop playsinline preload="none" width="100%">
               <source src="./static/videos/sidebyside/DreamerV3_walker-walk_light_color_hard.mp4"
                       type="video/mp4">
             </video>
             <p class="video-label is-failure">DreamerV3</p>
           </div>
           <div class="column is-one-fifth-tablet is-6-mobile">
-            <video autoplay muted loop playsinline width="100%">
+            <video data-lazy muted loop playsinline preload="none" width="100%">
               <source src="./static/videos/sidebyside/DrG_walker-walk_light_color_hard.mp4"
                       type="video/mp4">
             </video>
             <p class="video-label is-success">Dr. G</p>
           </div>
           <div class="column is-one-fifth-tablet is-6-mobile">
-            <video autoplay muted loop playsinline width="100%">
+            <video data-lazy muted loop playsinline preload="none" width="100%">
               <source src="./static/videos/sidebyside/DreamerV3+VIGOR_walker-walk_light_color_hard.mp4"
                       type="video/mp4">
             </video>
             <p class="video-label is-success">DreamerV3+VIGOR(Ours)</p>
           </div>
           <div class="column is-one-fifth-tablet is-6-mobile">
-            <video autoplay muted loop playsinline width="100%">
+            <video data-lazy muted loop playsinline preload="none" width="100%">
               <source src="./static/videos/sidebyside/TD-MPC2+VIGOR_walker-walk_light_color_hard.mp4"
                       type="video/mp4">
             </video>
@@ -707,35 +708,35 @@
         <h4 class="title is-5">door-opening, eval-extreme</h4>
         <div class="columns is-mobile is-multiline is-variable is-2">
           <div class="column is-one-fifth-tablet is-6-mobile">
-            <video autoplay muted loop playsinline width="100%">
+            <video data-lazy muted loop playsinline preload="none" width="100%">
               <source src="./static/videos/sidebyside/TD-MPC2_Door_eval-extreme.mp4"
                       type="video/mp4">
             </video>
             <p class="video-label is-failure">TD-MPC2</p>
           </div>
           <div class="column is-one-fifth-tablet is-6-mobile">
-            <video autoplay muted loop playsinline width="100%">
+            <video data-lazy muted loop playsinline preload="none" width="100%">
               <source src="./static/videos/sidebyside/DreamerV3_Door_eval-extreme.mp4"
                       type="video/mp4">
             </video>
             <p class="video-label is-failure">DreamerV3</p>
           </div>
           <div class="column is-one-fifth-tablet is-6-mobile">
-            <video autoplay muted loop playsinline width="100%">
+            <video data-lazy muted loop playsinline preload="none" width="100%">
               <source src="./static/videos/sidebyside/DrG_Door_eval-extreme.mp4"
                       type="video/mp4">
             </video>
             <p class="video-label is-failure">Dr. G</p>
           </div>
           <div class="column is-one-fifth-tablet is-6-mobile">
-            <video autoplay muted loop playsinline width="100%">
+            <video data-lazy muted loop playsinline preload="none" width="100%">
               <source src="./static/videos/sidebyside/DreamerV3+VIGOR_Door_eval-extreme.mp4"
                       type="video/mp4">
             </video>
             <p class="video-label is-moderate">DreamerV3+VIGOR(Ours)</p>
           </div>
           <div class="column is-one-fifth-tablet is-6-mobile">
-            <video autoplay muted loop playsinline width="100%">
+            <video data-lazy muted loop playsinline preload="none" width="100%">
               <source src="./static/videos/sidebyside/TD-MPC2+VIGOR_Door_eval-extreme.mp4"
                       type="video/mp4">
             </video>
@@ -778,56 +779,56 @@
       <h2 class="title is-4 has-text-centered">Rollout Gallery</h2>
       <div class="carousel results-carousel">
         <div class="item gallery-item">
-          <video muted loop playsinline autoplay width="100%">
+          <video data-lazy muted loop playsinline preload="none" width="100%">
             <source src="./static/videos/rollout/DreamerV3+VIGOR_finger-spin_moving_light_hard.mp4"
                     type="video/mp4">
           </video>
           <p class="gallery-label">DreamerV3+VIGOR · finger-spin, moving-light (hard)</p>
         </div>
         <div class="item gallery-item">
-          <video muted loop playsinline autoplay width="100%">
+          <video data-lazy muted loop playsinline preload="none" width="100%">
             <source src="./static/videos/rollout/TD-MPC2+VIGOR_cartpole-swingup_background_color_hard.mp4"
                     type="video/mp4">
           </video>
           <p class="gallery-label">TD-MPC2+VIGOR · cartpole-swingup, background-color (hard)</p>
         </div>
         <div class="item gallery-item">
-          <video muted loop playsinline autoplay width="100%">
+          <video data-lazy muted loop playsinline preload="none" width="100%">
             <source src="./static/videos/rollout/DreamerV3+VIGOR_walker-stand_light_position_hard.mp4"
                     type="video/mp4">
           </video>
           <p class="gallery-label">DreamerV3+VIGOR · walker-stand, light-position (hard)</p>
         </div>
         <div class="item gallery-item">
-          <video muted loop playsinline autoplay width="100%">
+          <video data-lazy muted loop playsinline preload="none" width="100%">
             <source src="./static/videos/rollout/TD-MPC2+VIGOR_cheetah-run_objects_color_hard.mp4"
                     type="video/mp4">
           </video>
           <p class="gallery-label">TD-MPC2+VIGOR · cheetah-run, objects-color (hard)</p>
         </div>
         <div class="item gallery-item">
-          <video muted loop playsinline autoplay width="100%">
+          <video data-lazy muted loop playsinline preload="none" width="100%">
             <source src="./static/videos/rollout/DreamerV3+VIGOR_walker-walk_cam_pos_hard.mp4"
                     type="video/mp4">
           </video>
           <p class="gallery-label">DreamerV3+VIGOR · walker-walk, cam-pos (hard)</p>
         </div>
         <div class="item gallery-item">
-          <video muted loop playsinline autoplay width="100%">
+          <video data-lazy muted loop playsinline preload="none" width="100%">
             <source src="./static/videos/rollout/TD-MPC2+VIGOR_finger-spin_background_video_hard.mp4"
                     type="video/mp4">
           </video>
           <p class="gallery-label">TD-MPC2+VIGOR · finger-spin, background-video (hard)</p>
         </div>
         <div class="item gallery-item">
-          <video muted loop playsinline autoplay width="100%">
+          <video data-lazy muted loop playsinline preload="none" width="100%">
             <source src="./static/videos/rollout/DreamerV3+VIGOR_Door_eval-hard.mp4"
                     type="video/mp4">
           </video>
           <p class="gallery-label">DreamerV3+VIGOR · door-opening, eval-hard</p>
         </div>
         <div class="item gallery-item">
-          <video muted loop playsinline autoplay width="100%">
+          <video data-lazy muted loop playsinline preload="none" width="100%">
             <source src="./static/videos/rollout/TD-MPC2+VIGOR_reacher-easy_light_color_hard.mp4"
                     type="video/mp4">
           </video>
@@ -854,7 +855,7 @@
 <footer class="footer">
   <div class="container">
     <div class="content has-text-centered">
-      <a class="icon-link" href="https://neurips.cc/virtual/2026/poster/153294" title="NeurIPS 2026 poster page">
+      <a class="icon-link" href="https://openreview.net/forum?id=MKDlrS5Ftr" title="Paper">
         <i class="fas fa-file-pdf"></i>
       </a>
       <a class="icon-link" href="https://github.com/mngupark" title="GitHub">
